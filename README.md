@@ -5,7 +5,7 @@
 * Create a project directory in your hpcc drive and copy the files within, "crayfish_edna_pipeline" directory from this GitHub page to your project directory
   * inside your project directory, there should be a, "config" directory with 2 files inside
   * inside your project directory, there should also be a, "scripts" directory with 7 files inside
-  * next, create a raw_seqs directory and move your raw fastq data to this directory
+  * next, create a raw_seqs directory and move your raw fastq.gz data to this directory
 
 * Open the config file and edit it to match your project directory name and make sure all paths match
   * look for "crayfish_edna_pipeline" and change to match your project directory name (the directory that contains the config and scripts directories)
@@ -32,8 +32,6 @@
   ### Test crabs
     
       crabs -h
-
-## Make sure data is in the project_directory/raw_seqs directory and that files are in a .fastq.gz format
 
 # To execute the pipeline:
   
