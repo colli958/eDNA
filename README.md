@@ -33,6 +33,8 @@
     
       crabs -h
 
+# Make sure data is in the project_directory/raw_seqs directory and that files are in a .fastq.gz format
+
 # To execute the pipeline:
   
     cd <path_to_project_directory>
